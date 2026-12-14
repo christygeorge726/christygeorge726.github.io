@@ -26,7 +26,7 @@ An open-source pipeline for cleaning TMS-EEG data, covering artifact suppression
 Experience
 ======
 
-**Graduate Researcher**, BSNLab, Kansas State University *(Aug 2025 – present)*
+**Graduate Research Assistant**, BSNLab, Kansas State University *(Aug 2025 – present)*
 
 **Research Assistant**, Department of Chemistry, CMS College Kottayam *(Aug 2024 – Jul 2025)*  
 Machine learning for discovering and optimizing singlet fission materials for advanced solar cells.
@@ -47,14 +47,14 @@ Education
 Skills
 ======
 
-* **Neuromodulation and electrophysiology:** TMS (MagVenture), TMS-EEG data collection, TEP analysis, rat EMG setup
-* **Signal processing:** EEGLAB, TESA, SSP-SIR, ICA
+* **Neuromodulation and electrophysiology:** TMS (MagVenture), TMS-EEG data collection, TEP analysis
+* **Signal processing:** MNE-Python, EEGLAB, TESA, SSP-SIR, ICA
 * **Source and E-field modeling:** MNE-Python, MNE-C, BEM forward models, SimNIBS (charm, E-field simulation), HCP-MMP1 parcellation
 * **Neuroimaging:** FreeSurfer, MRtrix3 (iFOD2, ACT, SIFT2 tractography), Freeview
-* **Programming:** MATLAB, Python, R (multilevel modeling)
+* **Programming:** MATLAB, Python, R (
 
-Honors
+Achievements
 ======
 
-* **ACM Summer School Scholar:** selected among the top 40 students in India for the ACM Summer School on Algorithmic Techniques in Computational Biology at IIT Hyderabad (sponsored by TCS Life Science Research).
 * 7th rank, B.Sc. Electronics, Mahatma Gandhi University (2018–2021).
+* **ACM Summer School Scholar:** selected among the top 40 students in India for the ACM Summer School on Algorithmic Techniques in Computational Biology at IIT Hyderabad (sponsored by TCS Life Science Research).
