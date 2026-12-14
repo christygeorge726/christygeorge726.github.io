@@ -20,9 +20,6 @@ A TMS-EEG study of how stimulation parameters affect connectivity between brain 
 **TMS-EEG Preprocessing Pipeline** *(in progress)*  
 An open-source pipeline for cleaning TMS-EEG data, covering artifact suppression, bad trial and channel handling, and export for source analysis.
 
-**In-Silico TMS Pulse-Shape Comparison** *(in progress)*  
-Runs the lab's MagVenture monophasic and biphasic waveforms through E-field and neuron models, then compares the predicted thresholds with measured data.
-
 [See all projects →](/portfolio/)
 
 Experience
