@@ -15,10 +15,10 @@ Projects
 ======
 
 **TMS Parameters and Cortical Connectivity** *(in progress)*  
-A TMS-EEG study of how stimulation parameters affect connectivity between brain hemispheres. Poster accepted at the Brain Stimulation Conference 2027.
+A TMS−EEG study of how stimulation parameters affect connectivity between brain hemispheres. Poster accepted at the Brain Stimulation Conference 2027.
 
-**TMS-EEG Preprocessing Pipeline** *(in progress)*  
-An open-source pipeline for cleaning TMS-EEG data, covering artifact suppression, bad trial and channel handling, and export for source analysis.
+**TMS−EEG Preprocessing Pipeline** *(in progress)*  
+An open-source pipeline for cleaning TMS−EEG data, covering artifact suppression, bad trial and channel handling, and export for source analysis.
 
 
 
@@ -46,7 +46,7 @@ Education
 Skills
 ======
 
-* **Neuromodulation and electrophysiology:** TMS (MagVenture), TMS-EEG data collection, TEP analysis
+* **Neuromodulation and electrophysiology:** TMS (MagVenture), TMS−EEG data collection, TEP analysis
 * **Signal processing:** MNE-Python, EEGLAB, TESA, SSP-SIR, ICA
 * **Source and E-field modeling:** MNE-Python, MNE-C, BEM forward models, SimNIBS (charm, E-field simulation), HCP-MMP1 parcellation
 * **Neuroimaging:** FreeSurfer, MRtrix3 (iFOD2, ACT, SIFT2 tractography), Freeview
