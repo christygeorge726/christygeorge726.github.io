@@ -9,7 +9,7 @@ redirect_from:
 
 I'm a **PhD student in Psychological Sciences at Kansas State University**, working in the Brain Stimulation and Neuroplasticity Laboratory (BSNLab) with Dr. Julio C. Hernández-Pavón.
 
-I study how **transcranial magnetic stimulation (TMS)** affects the brain, using EEG, MRI-based head models and computational modeling. My work covers TMS-EEG methods, electric-field (E-field) modeling and computational neuromodulation, including artifact removal, source-space analysis and how stimulation parameters such as pulse shape and intensity affect cortical connectivity.
+I study how **transcranial magnetic stimulation (TMS)** affects the brain, using EEG, MRI-based head models and computational modeling. My work covers **TMS−EEG** methods, electric-field (E-field) modeling and computational neuromodulation, including artifact removal, source-space analysis and how stimulation parameters such as pulse shape and intensity affect cortical connectivity.
 
 Projects
 ======
