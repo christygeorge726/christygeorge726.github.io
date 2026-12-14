@@ -50,10 +50,10 @@ Skills
 ======
 
 * **Neuromodulation and electrophysiology:** TMS (MagVenture), TMS-EEG data collection, TEP analysis, rat EMG setup
-* **Signal processing:** EEGLAB, TESA, SSP-SIR, ICA, decay artifact removal
+* **Signal processing:** EEGLAB, TESA, SSP-SIR, ICA
 * **Source and E-field modeling:** MNE-Python, MNE-C, BEM forward models, SimNIBS (charm, E-field simulation), HCP-MMP1 parcellation
 * **Neuroimaging:** FreeSurfer, MRtrix3 (iFOD2, ACT, SIFT2 tractography), Freeview
-* **Programming:** MATLAB, Python, R (multilevel modeling), Linux/tcsh workstation administration
+* **Programming:** MATLAB, Python, R (multilevel modeling)
 
 Honors
 ======
