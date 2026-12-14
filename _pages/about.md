@@ -21,7 +21,6 @@ A TMS-EEG study of how stimulation parameters affect connectivity between brain 
 An open-source pipeline for cleaning TMS-EEG data, covering artifact suppression, bad trial and channel handling, and export for source analysis.
 
 
-[See all projects →](/portfolio/)
 
 Experience
 ======
