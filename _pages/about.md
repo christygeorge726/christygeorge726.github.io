@@ -11,7 +11,7 @@ I'm a **PhD candidate in Psychological Sciences at Kansas State University**, wo
 
 I study how **transcranial magnetic stimulation (TMS)** affects the brain, using EEG, MRI-based head models and computational modeling. My work covers TMS-EEG methods, electric-field (E-field) modeling and computational neuromodulation, including artifact removal, source-space analysis and how stimulation parameters such as pulse shape and intensity affect cortical connectivity. Long term, I want to focus mainly on simulation-based research while still collecting data in the lab.
 
-Current Projects
+Projects
 ======
 
 **TMS Parameters and Cortical Connectivity** *(in progress)*  
